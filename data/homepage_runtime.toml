@@ -1,5 +1,5 @@
-rotationKey = "2026-W48"
-rotationIndex = 12
+rotationKey = "2026-W49"
+rotationIndex = 13
 rotationEpoch = "2026-W36"
 rotationTimezone = "Asia/Kuala_Lumpur"
 selectedLimitCap = 3
@@ -8,7 +8,7 @@ recentLimit = 5
 pinnedSize = 2
 rotationSlots = 1
 poolSize = 12
-poolOffset = 0
+poolOffset = 1
 
 [[selected]]
 pageId = "3da7a59e-0439-8009-b009-dd5dadeb2e88"
@@ -21,14 +21,14 @@ path = "posts/website-must-diy"
 source = "pinned"
 
 [[selected]]
-pageId = "3dc7a59e-0439-80d0-9f35-dc69b0565f92"
-path = "posts/blogging-in-the-age-of-ai"
+pageId = "3d07a59e-0439-8048-ae89-da587d3ba5d0"
+path = "posts/first-Hackathon"
 source = "rotationPool"
 
 [secondary]
 
-rotationKey = "2026-W48"
-rotationIndex = 12
+rotationKey = "2026-W49"
+rotationIndex = 13
 rotationEpoch = "2026-W36"
 rotationTimezone = "Asia/Kuala_Lumpur"
 selectedLimitCap = 3
@@ -37,7 +37,7 @@ recentLimit = 5
 pinnedSize = 2
 rotationSlots = 1
 poolSize = 4
-poolOffset = 0
+poolOffset = 1
 
 [[secondary.selected]]
 pageId = "3da7a59e-0439-81ee-af5a-e8f869c985c3"
@@ -50,6 +50,6 @@ path = "posts/website-must-diy--zh-cn"
 source = "pinned"
 
 [[secondary.selected]]
-pageId = "3db7a59e-0439-81fc-b1a2-f1ccf45920bd"
-path = "posts/forever-project--zh-cn"
+pageId = "3da7a59e-0439-81d9-906d-cd22ae9c9b8e"
+path = "posts/if-memory-is-precious-to-you--zh-cn"
 source = "rotationPool"
